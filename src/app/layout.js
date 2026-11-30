@@ -2,6 +2,7 @@ import "./globals.css";
 import Script from "next/script";
 
 export const metadata = {
+  alternates: { canonical: "/" },
   verification: { google: "googleae408a17cd9fd496.html" },
   metadataBase: new URL("https://anika-portfolio-lyart.vercel.app"),
   title: "Annika | Frontend Developer",
