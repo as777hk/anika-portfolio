@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anika-portfolio-lyart.vercel.app/sitemap.xml
