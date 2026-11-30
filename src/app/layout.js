@@ -3,7 +3,6 @@ import Script from "next/script";
 
 export const metadata = {
   verification: { google: "googleae408a17cd9fd496.html" },
-  verification: { google: "googleae408a17cd9fd496.html" },
   metadataBase: new URL("https://anika-portfolio-lyart.vercel.app"),
   title: "Annika | Frontend Developer",
   description: "Annika is a frontend developer building responsive web experiences with JavaScript, React, Next.js, Tailwind CSS, Figma and Motion.",
