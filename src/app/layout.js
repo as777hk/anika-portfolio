@@ -2,6 +2,7 @@ import "./globals.css";
 import Script from "next/script";
 
 export const metadata = {
+  alternates: { canonical: "/" },
   metadataBase: new URL("https://anika-portfolio-lyart.vercel.app"),
   title: "Annika | Frontend Developer",
   description: "Annika is a frontend developer building responsive web experiences with JavaScript, React, Next.js, Tailwind CSS, Figma and Motion.",
