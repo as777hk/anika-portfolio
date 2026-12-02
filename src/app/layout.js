@@ -26,10 +26,37 @@ export const metadata = {
   other: { "theme-color": "#101319" }
 };
 
+const portfolioStructuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://anika-portfolio-lyart.vercel.app/#person",
+      name: "Annika",
+      jobTitle: "Frontend Developer",
+      url: "https://anika-portfolio-lyart.vercel.app/",
+      description: "Frontend developer building responsive web experiences with JavaScript, React, Next.js, Tailwind CSS, Figma and Motion.",
+      knowsAbout: ["Frontend development", "JavaScript", "React", "Next.js", "Tailwind CSS", "Figma", "Motion design"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://anika-portfolio-lyart.vercel.app/#website",
+      name: "Annika Portfolio",
+      url: "https://anika-portfolio-lyart.vercel.app/",
+      publisher: { "@id": "https://anika-portfolio-lyart.vercel.app/#person" },
+      inLanguage: "en",
+    },
+  ],
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(portfolioStructuredData).replace(/</g, "\\u003c") }}
+        />
         <Script id="reload-scroll-top" strategy="beforeInteractive">{`(() => {
           try {
             const navigation = window.performance?.getEntriesByType?.("navigation")?.[0];
