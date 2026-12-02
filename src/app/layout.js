@@ -13,14 +13,14 @@ export const metadata = {
   },
   openGraph: {
     title: "Annika | Frontend Developer",
-    description: "Explore Annika’s frontend development work in React, Next.js, responsive UI, accessible interfaces, Figma and motion design."
+    description: "Explore Annika’s frontend development work in React, Next.js, responsive UI, accessible interfaces, Figma and motion design.",
     type: "website",
     images: [{ url: "/as-logo-31b3d8.webp", width: 240, height: 240, alt: "AS monogram logo on a charcoal background" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "Annika | Frontend Developer",
-    description: "Thoughtful interfaces. Modern web experiences.",
+    description: "Explore Annika’s frontend development work in React, Next.js, responsive UI, accessible interfaces, Figma and motion design.",
     images: ["/as-logo-31b3d8.webp"]
   },
   other: { "theme-color": "#101319" }
