@@ -5,7 +5,7 @@ export const metadata = {
   alternates: { canonical: "/" },
   metadataBase: new URL("https://anika-portfolio-lyart.vercel.app"),
   title: "Annika | Frontend Developer",
-  description: "Annika is a frontend developer building responsive web experiences with JavaScript, React, Next.js, Tailwind CSS, Figma and Motion.",
+  description: "Frontend developer portfolio by Annika featuring responsive React and Next.js projects, accessible UI, Tailwind CSS, Figma and motion design.",
   icons: {
     icon: [{ url: "/as-mark-31b3d8.webp", type: "image/webp" }],
     shortcut: [{ url: "/as-mark-31b3d8.webp", type: "image/webp" }],
@@ -13,7 +13,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Annika | Frontend Developer",
-    description: "Thoughtful interfaces. Modern web experiences.",
+    description: "Explore Annika’s frontend development work in React, Next.js, responsive UI, accessible interfaces, Figma and motion design."
     type: "website",
     images: [{ url: "/as-logo-31b3d8.webp", width: 240, height: 240, alt: "AS monogram logo on a charcoal background" }]
   },
