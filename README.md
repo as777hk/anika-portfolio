@@ -21,8 +21,7 @@ npm start
 ```
 
 ## Links
-- **GitHub source:** https://github.com/samscaleup777/anika-portfolio
-- **Git-connected deployment (auto deploys from `main`):** https://anika-portfolio-github-hk777.vercel.app
-- **Original live URL (kept unchanged):** https://anika-portfolio-hk777.vercel.app
+- **Official live portfolio:** https://anika-portfolio-lyart.vercel.app
+- **GitHub source:** https://github.com/as777hk/anika-portfolio
 
 Weather refreshes about every 15 minutes while the page is open, and local time/theme update automatically. External APIs or hosting may occasionally be unavailable; the page shows a fallback message and cannot promise 100% uptime.
